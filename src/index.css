@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Brand colours from the Pinterest board. [GUESS: sage/cream; confirm with Abbey] */
+@theme {
+  --color-cream: #faf6ef;
+  --color-sage: #9caf88;
+  --color-cocoa: #4b3621;
+  --color-blush: #e8b4b8;
+}
